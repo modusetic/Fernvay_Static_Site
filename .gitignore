@@ -1,0 +1,11 @@
+# WordPress theme files — not part of the static site
+front-page.php
+front-page.php.bak
+header.php
+footer.php
+functions.php
+index.php
+style.css.bak
+assets/js/main.js.bak
+prompt
+roi-calculator-snippet.html
